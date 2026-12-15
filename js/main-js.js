@@ -16,7 +16,7 @@ window.onload = function (e) {
     
     <hr>
     <h2 class="">
-      March 5-6<sup>th</sup>,2027
+      March 12<sup>th</sup>-13<sup>th</sup>, 2027
     </h2> 
     <h4 class="">ComSIA 2027 WILL BE JOINTLY ORGANISED BY SCHOOL OF <br/> OPEN LEARNING, UNIVERSITY OF DELHI AND <br/> SHAHEED RAJGURU COLLEGE OF APPLIED SCIENCES, <br/> UNIVERSITY OF DELHI AND<br/>SILICON UNIVERSITY, ODISHA</h4>
     <p id="demo" style="font-size:1.4rem;font-weight:500"></p>
@@ -257,7 +257,7 @@ This service was provided for free by Microsoft and they bore all expenses, incl
 
 // me commented
 // Set the date we're counting down to
-var countDownDate = new Date("March 5, 2027 12:00:00").getTime();
+var countDownDate = new Date("March 12, 2027 12:00:00").getTime();
 
 // Update the count down every 1 second
 var x = setInterval(function () {
